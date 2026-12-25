@@ -6,16 +6,16 @@
 
 <p align="center">Обсуждайте задачи, работайте с файлами и проверяйте изменения в одном окне.</p>
 
-<h2 align="center"><a href="https://github.com/polakovmaks011-boop/Veray/releases/download/v3.1.5/Veray-3.1.5-Setup-x64.exe">Скачать установщик для Windows x64</a></h2>
+<h2 align="center"><a href="https://github.com/polakovmaks011-boop/Veray/releases/download/v3.1.6/Veray-3.1.6-Setup-x64.exe">Скачать установщик для Windows x64</a></h2>
 
 <p align="center">
-  Версия 3.1.5 · Автообновления ·
-  <a href="https://github.com/polakovmaks011-boop/Veray/releases/tag/v3.1.5">О выпуске</a>
+  Версия 3.1.6 · Автообновления ·
+  <a href="https://github.com/polakovmaks011-boop/Veray/releases/tag/v3.1.6">О выпуске</a>
 </p>
 
 ## Установка
 
-1. Откройте `Veray-3.1.5-Setup-x64.exe` и выберите язык мастера — русский или английский.
+1. Откройте `Veray-3.1.6-Setup-x64.exe` и выберите язык мастера — русский или английский.
 2. Нажмите **Обзор** и укажите диск и папку. На шаге **Ярлыки Veray** выберите, где создать ярлыки — на рабочем столе, в меню «Пуск» или в обоих местах.
 3. На последнем шаге можно сразу запустить Veray и открыть подсказку **Показать, как закрепить на панели задач**.
 
@@ -66,10 +66,10 @@
 
 ### Переносная версия
 
-Если установка не нужна, [скачайте ZIP для Windows x64](https://github.com/polakovmaks011-boop/Veray/releases/download/v3.1.5/Veray-3.1.5-Windows-x64.zip). Распакуйте архив целиком и откройте `Veray/Veray.exe`. Для обновления закройте Veray и распакуйте новый ZIP в отдельную папку. При смене пути заново подготовьте расширение браузера.
+Если установка не нужна, [скачайте ZIP для Windows x64](https://github.com/polakovmaks011-boop/Veray/releases/download/v3.1.6/Veray-3.1.6-Windows-x64.zip). Распакуйте архив целиком и откройте `Veray/Veray.exe`. Для обновления закройте Veray и распакуйте новый ZIP в отдельную папку. При смене пути заново подготовьте расширение браузера.
 
 ## Проверка файлов
 
-Установщик пока без цифровой подписи издателя Windows. При автообновлении Veray проверяет подпись [манифеста обновления](https://github.com/polakovmaks011-boop/Veray/releases/download/v3.1.5/latest.json) и контрольную сумму установщика. Для ручной проверки EXE и ZIP скачайте [SHA256SUMS.txt](https://github.com/polakovmaks011-boop/Veray/releases/download/v3.1.5/SHA256SUMS.txt).
+Установщик пока без цифровой подписи издателя Windows. При автообновлении Veray проверяет подпись [манифеста обновления](https://github.com/polakovmaks011-boop/Veray/releases/download/v3.1.6/latest.json) и контрольную сумму установщика. Для ручной проверки EXE и ZIP скачайте [SHA256SUMS.txt](https://github.com/polakovmaks011-boop/Veray/releases/download/v3.1.6/SHA256SUMS.txt).
 
 GitHub автоматически добавляет к выпуску архивы **Source code**. В них только эта страница и изображения. Исходный код Veray закрыт.
